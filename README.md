@@ -181,7 +181,3 @@ npm run dev
 # Verify Python dependencies
 python verify_setup.py
 ```
-
-## License
-
-Add your project license here (for example, MIT).
